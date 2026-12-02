@@ -9,7 +9,7 @@ let revealObserverInitialized = false;
 let introStarted = false;
 
 const WEDDING_CONFIG = {
-  whatsappNumber: "33766703998",
+  whatsappNumber: "33645371629",
   brideName: "Ilham",
   groomName: "El Mehdi",
   weddingDate: new Date(2027, 0, 23, 18, 30, 0).getTime(),
